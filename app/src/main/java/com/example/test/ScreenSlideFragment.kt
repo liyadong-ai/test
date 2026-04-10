@@ -33,6 +33,7 @@ class ScreenSlideFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         binding.pager.adapter = ScreenSlidePagerAdapter(this)
+        binding.pager.setPageTransformer(CardPageTransformer())
 
         binding.pager.setCurrentItem(3, false)
 
